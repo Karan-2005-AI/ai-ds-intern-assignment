@@ -1,5 +1,9 @@
 # On-device AI assistant for a university syllabus (AI & Data Science intern assignment)
 
+![Python](https://img.shields.io/badge/python-3.10%2B-blue) ![Runs offline](https://img.shields.io/badge/runs-100%25%20offline-brightgreen) ![Model](https://img.shields.io/badge/model-Qwen2.5--1.5B%20Q4-orange) ![License](https://img.shields.io/badge/license-MIT-lightgrey)
+
+**Contents:** [Run it](#run-it-in-under-10-minutes-windows-powershell) | [Results](#part-b---measurement-25-questions-evalquestionscsv) | [Failures](#three-worst-failures-and-what-i-would-fix-next) | [Limits](#honest-limits) | [Repo map](#repo-map) | [Universities](universities/README_scoring.md) | [Pitch script](docs/PITCH_SCRIPT.md)
+
 A question-answering assistant that runs **fully on a laptop** (no cloud, no paid API) over one public 88-page document:
 the **NIT Delhi B.Tech Artificial Intelligence & Data Science curriculum** (official, public).
 Every answer shows the **page and passage** it came from.
@@ -76,8 +80,8 @@ Also seen: answers that were only a citation (`[Page 11]`, `Module-IV`) without 
 | `start_server.ps1` | starts the local model |
 | `evaluate.py`, `make_report.py`, `eval/` | questions, raw results per run, evaluation sheet, before/after table, retrieval check |
 | `universities/` | Part C: scored list of private universities (`README_scoring.md` explains it) |
-| `PITCH_SCRIPT.md` | Part D: 3-minute demo + pitch script |
-| `NOTE_one_page.md` | tools used, time spent, week-one plan |
+| `docs/PITCH_SCRIPT.md` | Part D: 3-minute demo + pitch script |
+| `docs/NOTE_one_page.md` | tools used, time spent, week-one plan |
 | `tools_download_model.py` | helper I used because my internet was slow (not needed for you) |
 
 ## Source and licences
