@@ -1,0 +1,5 @@
+pypdf
+rank_bm25
+numpy
+requests
+psutil

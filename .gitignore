@@ -1,0 +1,5 @@
+models/
+bin/
+data/_dump.txt
+__pycache__/
+*.pyc

@@ -1,0 +1,17 @@
+{
+  "run": "course_header",
+  "model": "Qwen2.5-1.5B-Instruct Q4_K_M",
+  "prompt": "v1",
+  "chunk_chars": 1000,
+  "top_k": 3,
+  "course_header": true,
+  "n_questions": 25,
+  "accuracy_all": 0.76,
+  "accuracy_easy": 0.9,
+  "accuracy_hard": 0.6,
+  "correct_refusal_not_in_doc": 0.8,
+  "avg_response_s": 12.1,
+  "peak_rss_mb": 1663,
+  "hallucination_rate": 0.16,
+  "retrieval_hit_rate": 0.95
+}
