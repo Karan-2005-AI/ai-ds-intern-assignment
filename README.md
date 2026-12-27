@@ -35,6 +35,8 @@ python app.py --headers          # best configuration (course-aware chunks)
 Example: `Question> Which clustering algorithms are listed in Module-IV of the Machine Learning syllabus?`
 gives the answer plus `Passages used (PDF page numbers): p.63 ...`.
 
+See real example answers with page citations in [`docs/SAMPLE_RUN.md`](docs/SAMPLE_RUN.md).
+
 Page numbers are **PDF page numbers** (printed page number = PDF page - 1).
 
 ## Part B - measurement (25 questions, `eval/questions.csv`)
