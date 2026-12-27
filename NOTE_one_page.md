@@ -1,6 +1,6 @@
 # One-page note: tools, time, week one
 
-**Name / City:** <your full name>, <your city>   **Role:** AI and Data Science Intern
+**Name / City:** Karan Dewangan, Bilaspur   **Role:** AI and Data Science Intern
 
 ## Tools used and where (AI tools are allowed - disclosed honestly)
 | Tool | Where it was used |
